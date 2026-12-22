@@ -6,7 +6,7 @@ The program clears the screen, flashes random trait names for about a second, th
 
 ## Running it
 
-On Windows, run `dist/TFT-Random.exe`. No Python needed.
+On Windows, download `TFT-Random.exe` from the [latest release](https://github.com/NguyenDinhNhatNguyen/TFT-Random-SET16/releases/latest) and run it. No Python needed.
 
 From source, with Python 3:
 
